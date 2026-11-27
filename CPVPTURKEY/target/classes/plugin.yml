@@ -1,0 +1,11 @@
+name: OzelHediye
+version: 1.0.0
+main: com.cpvpturkey.ozelhediye.OzelHediye
+api-version: '1.21'
+libraries:
+  - com.mysql:mysql-connector-j:9.2.0
+  - com.zaxxer:HikariCP:6.2.1
+commands:
+  özelhediye:
+    aliases: [ozelhediye]
+    description: Günlük elmas hediyesi verir.
